@@ -1,3 +1,5 @@
+
+
 # AiSpace
 
 <p align="center">
@@ -57,7 +59,7 @@ Table of Contents
 
 ```text
 git clone https://github.com/yingyuankai/AiSpace.git
-cd AiSpace && pip install -r requirements
+cd AiSpace && pip install -r requirements.txt
 ```
 
 ## Instructions
